@@ -17,3 +17,9 @@ Thumbs.db
 
 # Temporary files
 *.tmp
+
+# Secrets / credentials
+.env
+.env.*
+*.key
+*.pem
