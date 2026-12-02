@@ -1,22 +1,15 @@
 # STATE
 
-- **Current Phase / Slice**: Batch 2B — live release complete
-- **Status**: Project Complete — OFFTYPE v1.2.0 & Overhauled Website Live
-- **Frozen Plan**: `docs/PLAN-v1.2.0.md`
+- **Current Phase / Slice**: SEO v1.2.2 — `DA-FROZEN`（待 Owner 授权 `IMPLEMENT`：Batch A → Batch B–D）
+- **Status**: `DA-FROZEN`（Batch A / B–D 尚未动代码）
+- **Frozen Plan**: `docs/PLAN-seo-v1.2.2.md`（v1.2.0 历史基线：`docs/PLAN-v1.2.0.md`）
 - **Release**: https://github.com/HugoRorschach/speech-website/releases/tag/v1.2.0
 - **Upstream Baseline**: `c:\Code\speech` `main@d962ce8`
   - `version.json` 3,170 B `3b16058f9651f108b5e89cdf7b56566117a9abd751f6f601fb4ad55acfa4c8ac`
-  - `LICENSE.txt` 3,705 B `c01e445683e88ea93d1a4774c8894be882fd6930e72c8970b4a881ceab9c4a29`
-  - `NOTICE.txt` 14,357 B `18021e6d45c325acb576b1860284f17a518106fb753e5f89468239659389c7f3`
   - `OFFTYPE-Setup-1.2.0.exe` 168,109,015 B `d3c06825e235488bb8ec83b9fe7c7e381234bc0be0dc326d63ce9f6e8640fdda`
 - **Blocking / Residual**
-  - None. Pages enabled (`build_type=workflow`, `cname=null`); both manifests HTTP 200 + matching hash.
+  - 待 Owner 确认 `PLAN-seo-v1.2.2.md` 中 D1–D5 / DA-1–DA-3 裁决并明确签署 `IMPLEMENT` 授权；授权前严禁动代码。
 - **Round Log**
-  - 2026-12-02 Batch 2B: pushed overhauled site, voiced demo, robots.txt; live smoke verified.
-  - 2026-12-02 Batch 2A-media: voiced 38 s English→JA/FR/ES demo (1280×800, 989 KB, AAC mono, TP -1.3 dBFS), poster at 00:36.5, robots.txt added; build clean; no push.
-  - 2026-12-02 Batch 2A: local overhaul — cropped silent demo (1200×750, 26 s, 335 KB), two native screenshots as WebP, `/compare` merged into `#compare`, OG refreshed; build clean; no push.
-  - 2026-12-02 Batch 1B: Runbook A executed — Release v1.2.0 live (asset 168,109,015 B / `d3c06825…` verified, digest match); site flipped to v1.2.0; offtype.app + HugoRorschach.github.io `version.json` both 200 / `3b16058f…`.
-  - 2026-12-02 Batch 1A-privacy: removed legacy Wireshark image; Airplane Mode verify card.
-  - 2026-12-02 Batch 1A-copy: compare names Typeless, OFFTYPE price → Free, global-neutral copy.
-  - 2026-12-02 Batch 1A: local implementation + verification complete; await Owner preview / Batch 1B.
-  - 2026-12-02 Steps 1–4: review, plan, convergence, and freeze-to-disk completed.
+  - 2026-12-02 SEO v1.2.2 Step 4 (`DA-FROZEN`): 终审 PLAN v1.2.2 (rev 2)，收口 §6 全部待决项并合入 DA-1（Contact 3 卡防邮箱折行）/ DA-2（Footer 断点降序）/ DA-3（核心页 lastmod + H3 校验口径），落盘 `docs/PLAN-seo-v1.2.2.md` 与 `docs/STATE.md`；待 Owner 签署 `IMPLEMENT`。
+  - 2026-12-02 SEO v1.2.2 Steps 1–3: GSC 6 个月诊断（2,400 曝光全为 off-type 错词，目标词 0 曝光）→ Claude Code 只读摸底（确诊 4 个 i18n 空键 + Privacy H4 跳级）→ PLAN 初稿 → Claude Web R1–R6 审查收敛为 rev 2。
+  - 2026-12-02 v1.2.0 Batch 1–2B: v1.2.0 Release 与纯英新版官网上线完成（`HEAD = 74c040b`）；双端 `version.json` 200 一致。
