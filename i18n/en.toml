@@ -97,7 +97,7 @@ subtitle = "Speak naturally. Your words land at the cursor — transcribed, tran
 note = "v1.2.0 · Free · 160.3 MB · Windows 10/11 · No account"
 
 [home.demo]
-caption = "Spoken naturally · Recognized and translated locally, on-device"
+caption = "Spoken in English, translated locally to Japanese, French, and Spanish — unmute to hear live voice input."
 
 [home.capabilities]
 eyebrow = "Built for real work"
