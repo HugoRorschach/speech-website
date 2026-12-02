@@ -342,7 +342,7 @@ disclaimer = "*This policy is provided in plain English. It does not replace leg
 eyebrow = "Legal · Privacy Policy"
 title = "Privacy Policy"
 subtitle = "We collect nothing. This policy explains what that means in detail."
-meta = "Effective date: 2026-05-03 · Last updated: 2026-05-03"
+meta = "Effective date: 2026-05-03 · Last updated: 2026-12-02"
 
 [privacy_policy.section1]
 title = "What OFFTYPE Does Not Do"
@@ -371,8 +371,8 @@ item3 = "**Logs:** `%APPDATA%/OFFTYPE/logs/` — local diagnostic logs (only on 
 outro = "You can delete any of these at any time. Uninstalling OFFTYPE through Add or Remove Programs removes the application; the data folder may need to be deleted manually if you want to remove it completely."
 
 [privacy_policy.section4]
-title = "Cookies and Tracking"
-body = "OFFTYPE is a desktop app, not a website. It does not use cookies or trackers."
+title = "Website, Email, Cookies, and Tracking"
+body = "Neither the OFFTYPE desktop app nor the offtype.app website uses cookies, third-party analytics, or tracking scripts. The static website is hosted on Cloudflare Pages, which may process standard HTTP request metadata (such as IP addresses) for delivery and security under Cloudflare's privacy policy. If you email us directly for support or inquiries, we receive your email address and message solely to reply to you, never share it with third parties, and will delete your correspondence upon request."
 
 [privacy_policy.section5]
 title = "Third-Party Components"
@@ -381,7 +381,7 @@ p2 = "When you use network features, you interact directly with [Hugging Face](h
 
 [privacy_policy.section6]
 title = "Your Rights"
-body = "Because we do not collect personal data, there is generally no data to access, correct, or delete. If you are in the EU, you have rights under the GDPR regarding any personal data that third-party services (Hugging Face, github.com/k2-fsa, GitHub) may process when you use network features. To exercise those rights, contact those services directly or email us and we will point you in the right direction."
+body = "Because we do not collect personal data through the app, there is generally no account or telemetry data to access, correct, or delete. If you have emailed us directly, you may ask us to delete your email correspondence at any time. If you are in the EU, you also have rights under the GDPR regarding any standard HTTP metadata processed by third-party infrastructure (Cloudflare Pages, Hugging Face, github.com/k2-fsa, GitHub) when you visit the website or download models. To exercise those rights, contact those services directly or email us and we will point you in the right direction."
 
 [privacy_policy.section7]
 title = "Changes to This Policy"
@@ -729,7 +729,7 @@ item3 = "Is Windows Controlled Folder Access blocking `llama-server.exe`? (See I
 [docs.troubleshooting.t2]
 title = "Download is slow?"
 item1 = "SenseVoice downloads from Hugging Face. If the download is slow, retry from Settings → Models."
-item2 = "Qwen3-ASR downloads from GitHub Releases. OFFTYPE probes available mirrors and uses the fastest one."
+item2 = "Qwen3-ASR downloads directly from GitHub Releases (github.com/k2-fsa). If the download is slow or interrupted, retry from Settings → Models — downloads resume where they left off."
 
 [docs.troubleshooting.t3]
 title = "Nothing happens after launch?"
@@ -753,7 +753,7 @@ a3 = "Not currently. OFFTYPE is Windows-only. macOS and Linux are not on the imm
 q4 = "Is there a paid version?"
 a4 = "OFFTYPE is currently free. There is no subscription, no account, no payment."
 q5 = "Can I run it on a corporate network?"
-a5 = "Yes. OFFTYPE only needs network access for the initial model download and the static model manifest check. After that, it works fully offline. If your firewall blocks model downloads, allow access to huggingface.co."
+a5 = "Yes. OFFTYPE only needs network access for the initial model download and the static model manifest check. After that, it works fully offline. If your firewall blocks downloads, allow access to huggingface.co, github.com, and HugoRorschach.github.io."
 q6 = "How do I uninstall?"
 a6 = "Windows Settings → Apps → OFFTYPE → Uninstall. To remove all data, delete `%APPDATA%\\OFFTYPE\\` manually."
 
