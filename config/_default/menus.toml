@@ -5,8 +5,7 @@ url = "/"
 
 [[main]]
 name = "Compare"
-pageRef = "compare"
-url = "/compare/"
+url = "/#compare"
 
 [[main]]
 name = "Privacy"

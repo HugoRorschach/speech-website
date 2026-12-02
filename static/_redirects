@@ -22,3 +22,8 @@
 /refund /contact/ 301
 /refund/ /contact/ 301
 /refund/* /contact/ 301
+
+# Compare page merged into homepage #compare anchor (permanent)
+/compare /#compare 301
+/compare/ /#compare 301
+/compare/* /#compare 301

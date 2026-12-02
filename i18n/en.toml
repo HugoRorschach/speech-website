@@ -59,6 +59,8 @@ copyright = "&copy; 2026 OFFTYPE. All rights reserved."
 [button]
 download_windows = "Download for Windows"
 download_installer = "Download Installer"
+how_privacy = "How privacy works"
+see_models = "See all models"
 see_compare = "See how it compares"
 see_proof = "See how to verify"
 see_comparison = "See the comparison"
@@ -88,49 +90,88 @@ desc = "Dictation, 7-language translation, and text polishing continue working l
 # 5. HOME page
 [home]
 [home.hero]
-eyebrow = "OFFTYPE · Offline voice input for Windows"
+eyebrow = "OFFLINE VOICE INPUT FOR WINDOWS"
 title = "Your voice."
 title_accent = "Stays local."
-subtitle = "Speak naturally. Your words appear instantly — without leaving your machine.\nNo cloud. No subscriptions. No tracking."
-note = "Free · ~160 MB installer · Windows 10 or later"
+subtitle = "Speak naturally. Your words land at the cursor — transcribed, translated, and polished on your own machine. No cloud, no account, no tracking."
+note = "v1.2.0 · Free · 160.3 MB · Windows 10/11 · No account"
 
-[home.values]
-eyebrow = "What makes it different"
-title = "Three things that don't happen anywhere else."
+[home.demo]
+caption = "Spoken naturally · Recognized and translated locally, on-device"
 
-[home.values.offline]
-title = "100% Offline"
-desc = "ASR, punctuation, translation — every step runs locally. Turn on Airplane Mode and it keeps working with zero network requests."
-link = "See the proof →"
+[home.capabilities]
+eyebrow = "Built for real work"
+title = "Four things that never touch a server."
+intro = "Every shortcut below runs on the machine in front of you. Rebind it, test it, and keep working offline."
 
-[home.values.translate]
-title = "Real-Time Translation"
-desc = "Speak naturally and type in another language. On-device translation across seven output languages: English, Japanese, Korean, French, Spanish, German, and Chinese."
-link = "Compare features →"
+[home.capabilities.ptt]
+title = "Push-to-talk or continuous listening"
+desc = "Hold the hotkey to dictate, or switch to continuous voice activity detection. Both trigger modes share the same engine, and both hotkeys can be rebound."
+key = "Ctrl+Space"
 
-[home.values.dialects]
-title = "30+ Languages & Dialects"
-desc = "English, Japanese, Korean, French, Spanish, German, Arabic, Hindi, Vietnamese, and regional dialects — all recognized on-device."
-link = "See all models →"
+[home.capabilities.translate]
+title = "A dedicated translate hotkey"
+desc = "Translate a single utterance without changing your global mode. Seven target languages: English, Japanese, Korean, French, Spanish, German, and Chinese."
+key = "Ctrl+Shift+Space"
 
-[home.steps]
-eyebrow = "How it works"
-title = "Four steps. Zero hops to the cloud."
-subtitle = "From microphone to cursor — every byte stays on your device."
-step1 = "Microphone"
-step2 = "Local ASR"
-step3 = "Local AI"
-step4 = "Text appears"
+[home.capabilities.polish]
+title = "Polish and custom vocabulary"
+desc = "Rewrite a line in Formal, Casual, or Simple tone, and teach the recognizer the names, acronyms, and jargon you actually use."
+key = "Formal · Casual · Simple"
 
-[home.proof_teaser]
-eyebrow = "Verify it yourself"
-title = "Offline in 30 seconds."
-body = "Download the models once, then turn on Airplane Mode. Dictation, translation, and polish keep working with zero network access."
+[home.capabilities.mic]
+title = "Microphone control that keeps up"
+desc = "Duplicate devices collapse into one entry, input levels test live, and hot-plugging a USB or Bluetooth microphone recovers automatically."
+key = "Live input test"
+
+[home.showcase]
+eyebrow = "The interface"
+title = "Small windows. Everything within reach."
+intro = "Two views do most of the work: recent results while you dictate, and one preferences panel for the rest."
+
+[home.showcase.translate]
+label = "RECENT RESULTS"
+title = "In memory, never on disk"
+desc = "Results stay in memory and disappear when you exit. Clear, Copy, and Paste act on a single line — and Paste restores the clipboard you had before."
+
+[home.showcase.preferences]
+label = "PREFERENCES"
+title = "Full local control"
+desc = "Pick the speech and language models, optionally connect a local Ollama instance, rebind both hotkeys, and test your microphone before you start."
+
+[home.privacy]
+eyebrow = "Zero network"
+title = "Don't take our word for it."
+body = "Download the models once, then switch on Airplane Mode. Dictation, translation, and polishing keep working with no network access at all."
+link = "How privacy works"
+
+[home.compare]
+eyebrow = "Comparison"
+title = "See how it compares."
+intro = "Three approaches to voice input. Only one keeps every step on your machine."
+
+[home.models]
+eyebrow = "On-demand models"
+title = "Downloaded once. Verifiable every time."
+body = "Models come directly from Hugging Face and GitHub Releases, with a mandatory SHA256 check and resumable downloads. Nothing is bundled that you don't need."
+footnote = "Already running Ollama? OFFTYPE can use it as an alternative local LLM."
+
+[home.models.sense_voice]
+size = "239 MB"
+note = "Required · 5 languages, auto-detected"
+
+[home.models.qwen3_asr]
+size = "~838 MB"
+note = "Optional · 30+ languages and dialects"
+
+[home.models.qwen25]
+size = "1.04 GB"
+note = "Optional · Local translation and polish"
 
 [home.cta]
 eyebrow = "Try it free"
-title = "Ready when you are."
-body = "Download once. Speak forever. Your voice never leaves the device."
+title = "Try it on your own machine."
+body = "Free to download. No account, no subscription, and no cloud."
 
 # 6. COMPARE page
 [compare]
