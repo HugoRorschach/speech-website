@@ -1,2 +1,24 @@
-/en/ / 301
+# English legacy prefix → root (permanent)
 /en/index.html / 301
+/en/* /:splat 301
+/en/ / 301
+/en / 301
+
+# Non-English legacy prefixes → root (temporary, kept for safety)
+/zh/* /:splat 302
+/zh / 302
+/ja/* /:splat 302
+/ja / 302
+/ko/* /:splat 302
+/ko / 302
+/fr/* /:splat 302
+/fr / 302
+/de/* /:splat 302
+/de / 302
+/es/* /:splat 302
+/es / 302
+
+# Refund page removed → Contact (permanent)
+/refund /contact/ 301
+/refund/ /contact/ 301
+/refund/* /contact/ 301

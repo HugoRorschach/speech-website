@@ -1,0 +1,3 @@
+static/version.json -text
+static/LICENSE.txt -text
+static/NOTICE.txt -text

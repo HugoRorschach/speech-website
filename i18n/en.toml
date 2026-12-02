@@ -25,8 +25,8 @@ title = "Docs"
 # 2. Navigation bar
 [nav]
 lang_aria = "Change language"
-github_aria = "GitHub repository"
-github_title = "OFFTYPE on GitHub"
+github_aria = "Releases & Issues"
+github_title = "Releases & Issues"
 
 [nav.link]
 compare = "Compare"
@@ -51,7 +51,6 @@ privacy_policy = "Privacy Policy"
 license = "License"
 notice = "Notice"
 contact = "Contact"
-refund = "Refund Policy"
 support_kofi = "Support on Ko-fi"
 
 copyright = "&copy; 2026 OFFTYPE. All rights reserved."
@@ -76,7 +75,7 @@ eyebrow = "OFFTYPE · Offline voice input for Windows"
 title = "Your voice."
 title_accent = "Stays local."
 subtitle = "Speak naturally. Your words appear instantly — without leaving your machine.\nNo cloud. No subscriptions. No tracking."
-note = "Free · ~200 MB installer · Windows 10 or later"
+note = "Free · ~160 MB installer · Windows 10 or later"
 
 [home.values]
 eyebrow = "What makes it different"
@@ -89,7 +88,7 @@ link = "See the proof →"
 
 [home.values.translate]
 title = "Real-Time Translation"
-desc = "Speak Chinese, get English. Or Japanese, Korean, French, German, Spanish. Six target languages, all processed on-device."
+desc = "Speak Chinese, get English. Or Japanese, Korean, French, German, Spanish, or Chinese. Seven output languages, all processed on-device."
 link = "Compare features →"
 
 [home.values.dialects]
@@ -110,6 +109,7 @@ step4 = "Text appears"
 eyebrow = "Proof, not promise"
 title = "1,683 packets.\n0 external connections."
 body = "We ran Wireshark while using OFFTYPE. The numbers are the only thing that matters — and they're all zero."
+caption = "Captured on an early local test build. A v1.2.0 capture will replace this image."
 
 [home.cta]
 eyebrow = "Try it free"
@@ -177,7 +177,7 @@ subtitle = "Not a slogan. A verifiable fact — captured in Wireshark."
 eyebrow = "Proof, captured live"
 title = "1,683 packets · 0 external connections"
 body = "We ran Wireshark while using OFFTYPE for voice input. The filter `ip.addr != 127.0.0.1 && ip.addr != ::1` shows all external network traffic. The result speaks for itself."
-caption = "Filter: `ip.addr != 127.0.0.1 && ip.addr != ::1` · 1,683 packets captured · 0 external connections during speech recognition"
+caption = "Filter: `ip.addr != 127.0.0.1 && ip.addr != ::1` · 1,683 packets captured · 0 external connections during speech recognition. Captured on an early local test build; a v1.2.0 capture will replace it."
 
 [privacy.architecture]
 title = "How your data flows"
@@ -209,7 +209,7 @@ body = "There is no opt-in. There is no tracking. There is no cloud."
 eyebrow = "Download"
 title = "Get OFFTYPE for Windows"
 subtitle = "For Windows 10 or later, 64-bit systems."
-size_note = "~200 MB installer · models downloaded on first run"
+size_note = "~160 MB installer · models downloaded on first run"
 
 [download.requirements]
 title = "System requirements"
@@ -249,6 +249,12 @@ desc = "Local LLM for punctuation correction, translation, and text polishing. R
 [download.changelog]
 title = "What's new"
 
+[download.changelog.v1_2_0]
+desc = "Refreshed licensing and third-party notices, updated model package sizes, and seven translation target languages."
+
+[download.checksum]
+summary = "SHA-256 checksum"
+
 [download.changelog.v1_0_1]
 desc = "Fixed VAD continuous mode crash, VADIterator compatibility, and added log rotation."
 
@@ -285,8 +291,8 @@ item7 = "There is no account. There is no analytics service."
 [privacy_policy.section2]
 title = "Network Activity"
 intro = "OFFTYPE only connects to the internet in two situations:"
-p1 = "**1. Model downloads** — When you install or update an AI model, files are downloaded from [Hugging Face](https://huggingface.co/privacy) or [ModelScope](https://www.modelscope.cn/privacy). These services may log standard HTTP metadata (IP, user agent) per their own policies. We do not receive this data. You can skip optional models; only the default ASR model downloads automatically on first run."
-p2 = "**2. Update checks** — The app may check [GitHub Releases](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement) for new versions. This sends a minimal request directly to GitHub; we do not receive or log it. You can disable this in Settings."
+p1 = "**1. Model downloads** — When you install an AI model, files are downloaded from the model host (for example, [Hugging Face](https://huggingface.co/privacy)) and the upstream model repository [github.com/k2-fsa](https://github.com/k2-fsa). These services may log standard HTTP metadata (IP, user agent) per their own policies. We do not receive this data. You can skip optional models; only the default ASR model downloads automatically on first run."
+p2 = "**2. Model manifest check** — The app fetches `version.json`, a static model manifest hosted on [GitHub Pages](https://HugoRorschach.github.io/speech-website/version.json), to learn which model versions are current. This is a plain file request; we do not receive or log it."
 p3 = "Voice recognition, punctuation, translation, and text injection happen entirely on your device with no network requests."
 
 [privacy_policy.section3]
@@ -304,11 +310,11 @@ body = "OFFTYPE is a desktop app, not a website. It does not use cookies or trac
 [privacy_policy.section5]
 title = "Third-Party Components"
 p1 = "OFFTYPE uses open-source AI models and libraries. None of them transmit data from your device. See the [Notice](/notice/) page for the full list."
-p2 = "When you use network features, you interact directly with [Hugging Face](https://huggingface.co/privacy), [ModelScope](https://www.modelscope.cn/privacy), and [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)."
+p2 = "When you use network features, you interact directly with [Hugging Face](https://huggingface.co/privacy), [github.com/k2-fsa](https://github.com/k2-fsa), and [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)."
 
 [privacy_policy.section6]
 title = "Your Rights"
-body = "Because we do not collect personal data, there is generally no data to access, correct, or delete. If you are in the EU, you have rights under the GDPR regarding any personal data that third-party services (Hugging Face, ModelScope, GitHub) may process when you use network features. To exercise those rights, contact those services directly or email us and we will point you in the right direction."
+body = "Because we do not collect personal data, there is generally no data to access, correct, or delete. If you are in the EU, you have rights under the GDPR regarding any personal data that third-party services (Hugging Face, github.com/k2-fsa, GitHub) may process when you use network features. To exercise those rights, contact those services directly or email us and we will point you in the right direction."
 
 [privacy_policy.section7]
 title = "Changes to This Policy"
@@ -319,50 +325,6 @@ title = "Contact"
 body = "Questions? Email [privacy@offtype.app](mailto:privacy@offtype.app)."
 
 disclaimer = "*This policy is provided in plain English. It does not replace legal advice.*"
-
-# 11. REFUND page
-[refund]
-[refund.hero]
-eyebrow = "Legal · Refund Policy"
-title = "Refund Policy"
-subtitle = "7-day money-back guarantee. No questions asked."
-meta = "Effective date: 2026-05-04 · Last updated: 2026-05-04"
-
-[refund.summary]
-title = "Summary"
-body = "If OFFTYPE doesn't work for you, email us within 7 days of purchase and we will refund you in full. We don't need a reason. Free downloads are not affected — this policy applies only to paid purchases."
-
-[refund.section1]
-title = "1. Eligibility"
-body = "We offer a **7-day money-back guarantee** on all paid purchases of OFFTYPE. If you are not satisfied with OFFTYPE for any reason, you may request a full refund within 7 days of your purchase date."
-
-[refund.section2]
-title = "2. How to Request a Refund"
-body = "Send an email to [refund@offtype.app](mailto:refund@offtype.app) with:"
-item1 = "The email address used at purchase"
-item2 = "Your order or receipt number (if available)"
-item3 = "A brief reason (optional — helps us improve)"
-outro = "We will process your refund within **3 business days** of receiving your request. Refunds are issued to the original payment method."
-
-[refund.section3]
-title = "3. Exceptions"
-body = "Refunds are not available if:"
-item1 = "More than 7 days have passed since the purchase date"
-item2 = "The purchase was made through a third-party reseller — please contact the reseller directly"
-
-[refund.section4]
-title = "4. Chargebacks"
-body = "If you experience any issue with OFFTYPE, please contact us before filing a chargeback with your payment provider. We are committed to resolving your issue promptly and a direct refund is faster than a chargeback dispute."
-
-[refund.section5]
-title = "5. Free Downloads"
-body = "OFFTYPE's base application is free to download and use. This refund policy applies only to optional paid purchases (e.g. Pro features). Free users are not entitled to a refund because nothing was paid."
-
-[refund.section7]
-title = "6. Contact"
-body = "For refund inquiries:"
-
-disclaimer = "This policy is written in plain English to be readable. It does not replace legal advice. If you have specific compliance questions for your organization, consult a qualified attorney."
 
 # 12. CONTACT page
 [contact]
@@ -390,7 +352,7 @@ privacy_note = "Questions about our [Privacy Policy](/privacy-policy/), data han
 
 refund_label = "Refunds & billing"
 refund_email = "refund@offtype.app"
-refund_note = "Refund requests within 7 days of purchase. See the [Refund Policy](/refund/)."
+refund_note = "Billing and refund questions for paid purchases. Email us and we'll help."
 
 [contact.before]
 title = "Before you email"
@@ -441,18 +403,18 @@ value = "Only needed for initial model download"
 
 [docs.install]
 title = "Installation"
-step1 = "Double-click `OFFTYPE-Setup-1.0.0.exe`"
+step1 = "Double-click the downloaded `OFFTYPE-Setup-*.exe` file"
 step2 = "Follow the wizard (choose install location, desktop shortcut)"
 step3 = "OFFTYPE launches automatically when done"
 
 [docs.install.security]
 title = "Security notice: Windows Controlled Folder Access"
-body = "OFFTYPE embeds [llama.cpp](https://github.com/ggerganov/llama.cpp) (MIT open source license) for on-device translation and text polishing. The Windows executable for this open source project is called `llama-cli.exe`. Because it lacks a commercial code signing certificate ($200–400/year), Windows Security may flag it as an unrecognized application."
-blocked = "If you see \"Controlled folder access blocked llama-cli.exe\":"
+body = "OFFTYPE embeds [llama.cpp](https://github.com/ggerganov/llama.cpp) (MIT open source license) for on-device translation and text polishing. The Windows executable for this open source project is called `llama-server.exe`. Because it lacks a commercial code signing certificate ($200–400/year), Windows Security may flag it as an unrecognized application."
+blocked = "If you see \"Controlled folder access blocked llama-server.exe\":"
 step1 = "Open Windows Security → Virus & threat protection"
 step2 = 'Under "Controlled folder access", click "Manage Controlled folder access"'
 step3 = 'Click "Allow an app through Controlled folder access" → Add an allowed app'
-step4 = "Browse to `C:\\Program Files\\OFFTYPE\\speech-server\\_internal\\llama-cpp\\llama-cli.exe`"
+step4 = "Browse to `llama-server.exe` inside the OFFTYPE installation folder"
 step5 = "Confirm"
 skip = "What happens if I skip this?"
 skip_body = "Translation and polish won't work. Voice input (ASR) is unaffected. It's your choice."
@@ -488,7 +450,7 @@ purpose = "Purpose"
 
 [docs.firstlaunch.optional.row1]
 model = "Qwen3-ASR"
-size = "~988 MB"
+size = "~838 MB"
 purpose = "Wider coverage: 30 languages + 22 Chinese dialects (Cantonese, Sichuanese, Vietnamese, Arabic, etc.)"
 
 [docs.firstlaunch.optional.row2]
@@ -610,7 +572,7 @@ title = "Quick start"
 
 [docs.quickstart.step1]
 title = "Download the installer."
-body = "Go to the [Download page](/download/) and download the Windows installer (~200 MB)."
+body = "Go to the [Download page](/download/) and download the Windows installer (~160 MB)."
 
 [docs.quickstart.step2]
 title = "Run the installer."
@@ -618,7 +580,7 @@ body = "Double-click the `.exe`. If Windows SmartScreen warns you, click \"More 
 
 [docs.quickstart.step3]
 title = "First launch downloads the default model."
-body = "OFFTYPE downloads SenseVoice-Small (~230 MB) on first run. This is the only required model."
+body = "OFFTYPE downloads SenseVoice-Small (~239 MB) on first run. This is the only required model."
 
 [docs.quickstart.step4]
 title = "Press Ctrl + Space and speak."
@@ -653,11 +615,11 @@ outro = "Right-click the tray icon → ASR Engine → choose. The model loads in
 
 [docs.translate]
 title = "Real-time translation"
-intro = "OFFTYPE can translate as you speak. Speak Chinese, get English. Speak English, get Japanese. Six target languages: English, Japanese, Korean, French, German, Spanish."
+intro = "OFFTYPE can translate as you speak. Speak Chinese, get English. Speak English, get Japanese. Seven output languages: English, Japanese, Korean, French, German, Spanish, and Chinese."
 step1 = "Open Settings → Translation."
 step2 = "Enable translation and choose target language."
 step3 = "Speak. The translated text is what appears at your cursor."
-outro = "Translation runs entirely on your machine via the local LLM (Qwen2.5-1.5B). Download it from Settings → Models if you haven't already (~1.1 GB)."
+outro = "Translation runs entirely on your machine via the local LLM (Qwen2.5-1.5B). Download it from Settings → Models if you haven't already (~1.04 GB)."
 
 [docs.config]
 title = "Configuration and data location"
@@ -694,25 +656,25 @@ item3 = "Disable translation if you only need transcription."
 
 [docs.troubleshooting.download]
 title = "Model download fails"
-item1 = "Check your internet connection. Model downloads need a one-time connection to Hugging Face or ModelScope."
-item2 = "If Hugging Face is slow, switch to ModelScope mirror in Settings → Models → Mirror."
+item1 = "Check your internet connection. Model downloads need a one-time connection to Hugging Face."
+item2 = "If Hugging Face is slow, retry the download from Settings → Models."
 
 [docs.troubleshooting.t1]
 title = "Translation / polish not working?"
 item1 = "Is Ollama enabled in Preferences but Ollama isn't running? (OFFTYPE will wait for the connection and time out)"
 item2 = "Is the Local LLM downloaded?"
-item3 = "Is Windows Controlled Folder Access blocking `llama-cli.exe`? (See Installation section above)"
+item3 = "Is Windows Controlled Folder Access blocking `llama-server.exe`? (See Installation section above)"
 
 [docs.troubleshooting.t2]
 title = "Download is slow?"
-item1 = "SenseVoice downloads from HuggingFace / ModelScope. In most regions, ModelScope picks up automatically."
+item1 = "SenseVoice downloads from Hugging Face. If the download is slow, retry from Settings → Models."
 item2 = "Qwen3-ASR downloads from GitHub Releases. OFFTYPE probes available mirrors and uses the fastest one."
 
 [docs.troubleshooting.t3]
 title = "Nothing happens after launch?"
 item1 = "Wait 5 seconds — the server needs time to start"
-item2 = "Open Task Manager to check if `speech-server.exe` is running"
-item3 = "If a previous version was installed, kill old processes first: `taskkill /F /IM speech-server.exe`"
+item2 = "Open Task Manager to check if OFFTYPE's background process is running"
+item3 = "If a previous version was installed, quit it from the tray and end any leftover OFFTYPE processes before launching the new version."
 
 [docs.troubleshooting.t4]
 title = "How do I uninstall?"
@@ -730,7 +692,7 @@ a3 = "Not currently. OFFTYPE is Windows-only. macOS and Linux are not on the imm
 q4 = "Is there a paid version?"
 a4 = "OFFTYPE is currently free. There is no subscription, no account, no payment."
 q5 = "Can I run it on a corporate network?"
-a5 = "Yes. OFFTYPE only needs network access for the initial model download and optional update checks. After that, it works fully offline. If your firewall blocks Hugging Face, configure the ModelScope mirror."
+a5 = "Yes. OFFTYPE only needs network access for the initial model download and the static model manifest check. After that, it works fully offline. If your firewall blocks model downloads, allow access to huggingface.co."
 q6 = "How do I uninstall?"
 a6 = "Windows Settings → Apps → OFFTYPE → Uninstall. To remove all data, delete `%APPDATA%\\OFFTYPE\\` manually."
 
@@ -776,49 +738,34 @@ coming_soon = "Soon"
 [license.hero]
 eyebrow = "Legal · License"
 title = "License"
-subtitle = "OFFTYPE is licensed under the Apache License, Version 2.0."
+subtitle = "OFFTYPE is proprietary software. Your use is governed by the OFFTYPE End User Software License Agreement below."
 
 [license.summary]
 title = "Summary in plain English"
-item1 = "You can use OFFTYPE freely, including in commercial settings."
-item2 = "You can modify and redistribute it, as long as you preserve the license and notices."
-item3 = "OFFTYPE is provided \"as is\", without warranty."
-item4 = "You cannot use the OFFTYPE name or logo to endorse derivative products without permission."
-caption = "This summary is informational and does not replace the License text below."
+item1 = "OFFTYPE is proprietary, closed-source software. All rights are reserved by the copyright holder."
+item2 = "You may install and use OFFTYPE for your own personal use and internal business purposes, as the agreement permits."
+item3 = "You may not modify, reverse engineer, or redistribute OFFTYPE except as the agreement expressly allows."
+item4 = "OFFTYPE is provided \"as is\", without warranty, to the extent permitted by law."
+caption = "This summary is informational. The full agreement below is authoritative."
 download = "Download LICENSE.txt"
 
 [license.full]
-title = "Apache License, Version 2.0"
-copyright = "Copyright 2026 OFFTYPE Contributors"
+title = "OFFTYPE End User Software License Agreement"
+copyright = "Copyright (c) 2026 OFFTYPE. All Rights Reserved."
 
 [license.footer]
-text = "For attributions of third-party software included with OFFTYPE, see the [Notice page](/notice/)."
+text = "Third-party open-source components and their licenses are listed on the [Notice page](/notice/)."
 
 [notice]
 [notice.hero]
 eyebrow = "Legal · Notice"
-title = "Open Source Notice"
-subtitle = "OFFTYPE is built on the work of many open-source projects. We're grateful for all of them."
+title = "Third-Party Notices"
+subtitle = "OFFTYPE is proprietary software built on the work of many open-source projects."
 
 [notice.summary]
-body = "OFFTYPE includes the open-source software components listed below. Each component is used under its own license. Names, copyright notices, and links to the upstream projects are reproduced in full as required."
+scope = "**The following licenses (including Apache 2.0 and MIT) apply only to the third-party open-source components and models bundled with OFFTYPE — not to OFFTYPE itself.**"
+body = "Each component is used under its own license. Names, copyright notices, and links to the upstream projects are reproduced in full below."
 download = "Download NOTICE.txt"
-
-[notice.section_core]
-title = "Core dependencies"
-
-[notice.section_models]
-title = "AI models"
-
-[notice.section_engine]
-title = "Bundled inference engine"
-
-[notice.section_runtime]
-title = ".NET runtime"
-
-[notice.section_python]
-title = "Transitive Python dependencies"
-caption = "Bundled by PyInstaller into the speech-server distribution."
 
 [notice.footer]
 text = "For OFFTYPE's own license terms, see the [License page](/license/)."

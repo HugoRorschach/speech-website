@@ -6,7 +6,7 @@
     <h1 class="page-title">{{ i18n "download.hero.title" }}</h1>
     <p class="page-sub">{{ i18n "download.hero.subtitle" }}</p>
     <div class="hero-actions" style="margin-top:32px;">
-      <a href="https://github.com/RorschachWang/speech-website/releases/download/v{{ .Site.Params.version }}/OFFTYPE-Setup-{{ .Site.Params.version }}.exe" class="btn btn-primary btn-large">{{ i18n "button.download_installer" }}</a>
+      <a href="https://github.com/HugoRorschach/speech-website/releases/download/v{{ .Site.Params.version }}/OFFTYPE-Setup-{{ .Site.Params.version }}.exe" class="btn btn-primary btn-large">{{ i18n "button.download_installer" }}</a>
     </div>
     <p class="download-size">{{ i18n "download.hero.size_note" }}</p>
   </div>
@@ -47,7 +47,7 @@
       <div class="model-card">
         <div class="model-card-header">
           <span class="badge badge-required">{{ i18n "badge.required" }}</span>
-          <span class="model-size">~230 MB</span>
+          <span class="model-size">239 MB</span>
         </div>
         <h3 class="model-name">{{ i18n "download.models.sense_voice.name" }}</h3>
         <p class="model-desc">{{ i18n "download.models.sense_voice.desc" }}</p>
@@ -55,7 +55,7 @@
       <div class="model-card">
         <div class="model-card-header">
           <span class="badge badge-optional">{{ i18n "badge.optional" }}</span>
-          <span class="model-size">~950 MB</span>
+          <span class="model-size">~838 MB</span>
         </div>
         <h3 class="model-name">{{ i18n "download.models.qwen3_asr.name" }}</h3>
         <p class="model-desc">{{ i18n "download.models.qwen3_asr.desc" }}</p>
@@ -63,7 +63,7 @@
       <div class="model-card">
         <div class="model-card-header">
           <span class="badge badge-optional">{{ i18n "badge.optional" }}</span>
-          <span class="model-size">~1.1 GB</span>
+          <span class="model-size">1.04 GB</span>
         </div>
         <h3 class="model-name">{{ i18n "download.models.qwen25.name" }}</h3>
         <p class="model-desc">{{ i18n "download.models.qwen25.desc" }}</p>
@@ -76,17 +76,31 @@
   <div class="container">
     <h2 class="section-title" style="text-align:center;margin-bottom:32px;">{{ i18n "download.changelog.title" }}</h2>
     <div class="changelog">
+      {{ if eq .Site.Params.version "1.2.0" }}
+      <div class="changelog-item">
+        <div class="changelog-version">v1.2.0</div>
+        <div class="changelog-date">2026-12-02</div>
+        <div class="changelog-desc">{{ i18n "download.changelog.v1_2_0.desc" }}</div>
+      </div>
+      {{ end }}
       <div class="changelog-item">
         <div class="changelog-version">v1.0.1</div>
-	        <div class="changelog-date">2026-05-05</div>
-	        <div class="changelog-desc">{{ i18n "download.changelog.v1_0_1.desc" }}</div>
-	      </div>
-	      <div class="changelog-item">
-	        <div class="changelog-version">v1.0.0</div>
+        <div class="changelog-date">2026-05-05</div>
+        <div class="changelog-desc">{{ i18n "download.changelog.v1_0_1.desc" }}</div>
+      </div>
+      <div class="changelog-item">
+        <div class="changelog-version">v1.0.0</div>
         <div class="changelog-date">2026-05-03</div>
         <div class="changelog-desc">{{ i18n "download.changelog.v1_0_0.desc" }}</div>
       </div>
     </div>
+    {{ if eq .Site.Params.version "1.2.0" }}
+    <details class="checksum">
+      <summary>{{ i18n "download.checksum.summary" }}</summary>
+      <code>d3c06825e235488bb8ec83b9fe7c7e381234bc0be0dc326d63ce9f6e8640fdda</code>
+      <span class="checksum-size">160.3 MB</span>
+    </details>
+    {{ end }}
   </div>
 </section>
 
@@ -99,7 +113,7 @@
         {{ i18n "support.pay_what_you_want.body" }}
       </p>
       <a href="https://ko-fi.com/hugororschach" class="btn btn-secondary" target="_blank" rel="noopener">{{ i18n "button.support_development" }}</a>
-      <p class="caption" style="margin-top:16px;">100% optional · Refundable within 7 days · No account required</p>
+      <p class="caption" style="margin-top:16px;">100% optional · No account required</p>
     </div>
   </div>
 </section>
