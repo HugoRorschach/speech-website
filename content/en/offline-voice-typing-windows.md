@@ -46,7 +46,7 @@ transcript for punctuation and readability. All three run on-device.
 
 The default speech model is SenseVoice-Small, which covers five languages and
 ships as a required download. An optional Qwen3-ASR model adds broader language
-coverage, including more than 30 languages and a large set of Chinese dialects,
+coverage, including more than 30 languages and regional dialects,
 at the cost of a bigger download. A small local language model handles
 punctuation and cleanup; if you already run a larger model through Ollama, you
 can point OFFTYPE at it for better rewriting quality. That larger model still
@@ -92,7 +92,7 @@ constraint: keep the speech pipeline on the machine.
 
 Offline tools make trade-offs, and it is worth stating them plainly.
 
-Language coverage depends on the model you install. The bundled model covers five
+Language coverage depends on the model you install. The default model covers five
 languages; the optional model covers far more, but it is a larger download and
 takes longer to load. Accuracy on unusual accents or specialized vocabulary will
 vary, and a custom dictionary is the usual fix.

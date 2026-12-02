@@ -26,7 +26,7 @@ official pages before you commit.
 | Processing location | Cloud servers | On-device |
 | Internet required | Yes | No, after the one-time model download |
 | Platforms | macOS, Windows, iOS, Android | Windows 10 and 11 |
-| Languages | 100+ with automatic detection | 5 bundled; 30+ with the optional Qwen3-ASR model |
+| Languages | 100+ with automatic detection | 5 by default; 30+ with the optional Qwen3-ASR model |
 | AI post-processing | Cloud cleanup and rewriting | Local polishing and punctuation |
 | Local translation | No | Yes, on-device |
 | Pricing | Free tier with a weekly word cap; Pro at $15/month or $12/month billed annually | Free |
@@ -70,11 +70,11 @@ is a real limitation, not a footnote.
 
 There is also a difference in how the tools handle language. Wispr Flow leans on
 automatic detection across a large language set. OFFTYPE asks you to install the
-model that matches your work: a smaller bundled model for five languages, or the
+model that matches your work: a smaller default model for five languages, or the
 optional Qwen3-ASR model for broader coverage. That is more setup and more disk
 space, but it also means the language support is a local file you control rather
 than a server-side feature that can change without notice. For a single-language
-user the bundled model is usually enough; for a multilingual user the optional
+user the default model is usually enough; for a multilingual user the optional
 model closes most of the gap.
 
 ## Who should stay with Wispr Flow

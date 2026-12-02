@@ -24,7 +24,7 @@ details on the official pages before you decide.
 | Processing location | Cloud servers | On-device |
 | Internet required | Yes | No, after the one-time model download |
 | Platforms | Windows, macOS, iOS, Android, Linux | Windows 10 and 11 |
-| Languages | 100+ with automatic detection | 5 bundled; 30+ with the optional Qwen3-ASR model |
+| Languages | 100+ with automatic detection | 5 by default; 30+ with the optional Qwen3-ASR model |
 | AI post-processing | Cloud LLM transcription, cleanup, and editing | Local polishing and punctuation |
 | Local translation | No | Yes, on-device |
 | Pricing | Free tier with a weekly word cap; Pro at $30/month or $12/month billed annually | Free |
@@ -57,8 +57,8 @@ After the required speech model downloads once, you can disconnect the network
 and keep typing. Translation and polishing also run locally, so the tool does
 not degrade into raw transcription when the network is gone.
 
-The bundled speech model covers five languages. The optional Qwen3-ASR model
-expands coverage to more than 30 languages and a large set of Chinese dialects,
+The default speech model covers five languages. The optional Qwen3-ASR model
+expands coverage to more than 30 languages and regional dialects,
 at the cost of a larger download and a longer load time. A small local language
 model handles punctuation and cleanup; if you already run a larger model through
 Ollama, you can point OFFTYPE at it and keep processing on-device.

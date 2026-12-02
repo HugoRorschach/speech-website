@@ -10,6 +10,7 @@
 - **Blocking / Residual**
   - Batch B–D 已本地提交，待 DA 核查 / 推送。
 - **Round Log**
+  - 2026-12-02 SEO v1.2.2 REWORK #1: 按 DA 核查统一回全球中立口径（`Chinese dialects`→`regional dialects`，head JSON-LD + 2 着陆页），并修正 SenseVoice-Small 为“默认模型”而非“bundled”（5 处文案）；仅文案，无 CSS/模板结构改动；本地提交，未推送。
   - 2026-12-02 SEO v1.2.2 Batch B–D (`IMPLEMENT`): 全站 SEO 门面（hugo.toml 默认描述、5 核心页 title/description/lastmod）、head.html（og:type=website、CSS minify+fingerprint、PNG favicon、SoftwareApplication JSON-LD 改用 dict）、Compare 摘要与内链、Contact 退款卡片与措辞清理（DA-1 3 列防折行）、3 个英语着陆页（`landing.html` + `.prose` + 竞品事实留证）+ Footer 第 4 列 Comparisons（DA-2 断点降序）；本地提交，未推送。
   - 2026-12-02 SEO v1.2.2 Batch A (`IMPLEMENT`): 修复 4 个线上 Bug（A1 `footer.copyright` / A4 `privacy_policy.disclaimer` 表作用域归位；A2 License/Notice 页脚 `*.footer.text` 键名；A3 Privacy 架构标题 H4→H3 + CSS 选择器），`hugo --minify --gc` 通过；待 DA 核查后推送。
   - 2026-12-02 SEO v1.2.2 Step 4 (`DA-FROZEN`): 终审 PLAN v1.2.2 (rev 2)，收口 §6 全部待决项并合入 DA-1（Contact 3 卡防邮箱折行）/ DA-2（Footer 断点降序）/ DA-3（核心页 lastmod + H3 校验口径），落盘 `docs/PLAN-seo-v1.2.2.md` 与 `docs/STATE.md`；待 Owner 签署 `IMPLEMENT`。
