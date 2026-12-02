@@ -36,6 +36,7 @@ download = "Download"
 
 # 3. Footer
 [footer]
+copyright = "&copy; 2026 OFFTYPE. All rights reserved."
 [footer.column]
 product = "Product"
 resources = "Resources"
@@ -52,8 +53,6 @@ license = "License"
 notice = "Notice"
 contact = "Contact"
 support_kofi = "Support on Ko-fi"
-
-copyright = "&copy; 2026 OFFTYPE. All rights reserved."
 
 # 4. Common UI strings
 [button]
@@ -327,6 +326,7 @@ body = "OFFTYPE is free, but making it took a lot of coffee. If it saves you tim
 
 # 10. PRIVACY POLICY page (legal)
 [privacy_policy]
+disclaimer = "*This policy is provided in plain English. It does not replace legal advice.*"
 [privacy_policy.hero]
 eyebrow = "Legal · Privacy Policy"
 title = "Privacy Policy"
@@ -379,8 +379,6 @@ body = "If this policy changes, we will update the date at the top and post a no
 [privacy_policy.section8]
 title = "Contact"
 body = "Questions? Email [privacy@offtype.app](mailto:privacy@offtype.app)."
-
-disclaimer = "*This policy is provided in plain English. It does not replace legal advice.*"
 
 # 12. CONTACT page
 [contact]
