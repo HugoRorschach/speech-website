@@ -18,10 +18,9 @@
           {{ i18n "privacy.proof.body" | safeHTML }}
         </p>
       </div>
-      <img src="/img/wireshark-zero-network.png" alt="Wireshark capture showing zero network requests" class="proof-image">
-      <p class="proof-caption">
-        {{ i18n "privacy.proof.caption" | safeHTML }}
-      </p>
+      <div style="max-width:640px;margin:0 auto;">
+        {{ partial "verify-card.html" . }}
+      </div>
     </div>
   </div>
 </section>

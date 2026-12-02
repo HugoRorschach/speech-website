@@ -60,13 +60,30 @@ copyright = "&copy; 2026 OFFTYPE. All rights reserved."
 download_windows = "Download for Windows"
 download_installer = "Download Installer"
 see_compare = "See how it compares"
-see_proof = "See the Wireshark capture"
+see_proof = "See how to verify"
 see_comparison = "See the comparison"
 support_development = "Support development"
 
 [badge]
 required = "REQUIRED"
 optional = "OPTIONAL"
+
+# Verification card (Airplane Mode proof)
+[verify]
+heading = "Verify it yourself in 30 seconds"
+note = "Recent results stay in memory only — cleared on exit or with one click."
+
+[verify.step1]
+title = "Download models once"
+desc = "Speech and local AI models download directly from Hugging Face and GitHub with SHA256 verification."
+
+[verify.step2]
+title = "Turn on Airplane Mode"
+desc = "Disconnect Wi-Fi and Ethernet completely."
+
+[verify.step3]
+title = "Speak, translate, and polish"
+desc = "Dictation, 7-language translation, and text polishing continue working locally with zero network access."
 
 # 5. HOME page
 [home]
@@ -83,7 +100,7 @@ title = "Three things that don't happen anywhere else."
 
 [home.values.offline]
 title = "100% Offline"
-desc = "ASR, punctuation, translation — every step runs locally. Verified by Wireshark: zero external network requests."
+desc = "ASR, punctuation, translation — every step runs locally. Turn on Airplane Mode and it keeps working with zero network requests."
 link = "See the proof →"
 
 [home.values.translate]
@@ -106,10 +123,9 @@ step3 = "Local AI"
 step4 = "Text appears"
 
 [home.proof_teaser]
-eyebrow = "Proof, not promise"
-title = "1,683 packets.\n0 external connections."
-body = "We ran Wireshark while using OFFTYPE. The numbers are the only thing that matters — and they're all zero."
-caption = "Captured on an early local test build. A v1.2.0 capture will replace this image."
+eyebrow = "Verify it yourself"
+title = "Offline in 30 seconds."
+body = "Download the models once, then turn on Airplane Mode. Dictation, translation, and polish keep working with zero network access."
 
 [home.cta]
 eyebrow = "Try it free"
@@ -171,13 +187,12 @@ body = "Free to download. Runs on Windows 10 and later."
 [privacy.hero]
 eyebrow = "Privacy by design"
 title = "Zero network requests.\nYour voice never leaves your machine."
-subtitle = "Not a slogan. A verifiable fact — captured in Wireshark."
+subtitle = "Not a slogan. A verifiable fact you can check yourself."
 
 [privacy.proof]
-eyebrow = "Proof, captured live"
-title = "1,683 packets · 0 external connections"
-body = "We ran Wireshark while using OFFTYPE for voice input. The filter `ip.addr != 127.0.0.1 && ip.addr != ::1` shows all external network traffic. The result speaks for itself."
-caption = "Filter: `ip.addr != 127.0.0.1 && ip.addr != ::1` · 1,683 packets captured · 0 external connections during speech recognition. Captured on an early local test build; a v1.2.0 capture will replace it."
+eyebrow = "Verify it yourself"
+title = "Offline in 30 seconds"
+body = "Download the models once, then disconnect Wi-Fi and Ethernet. Dictation, translation, and polish keep working entirely on your device."
 
 [privacy.architecture]
 title = "How your data flows"
@@ -684,7 +699,7 @@ item2 = "Model files are stored in `%APPDATA%\\OFFTYPE\\models\\`. You'll need t
 [docs.faq]
 title = "FAQ"
 q1 = "Does OFFTYPE send my voice anywhere?"
-a1 = "No. Voice recognition, punctuation, and translation all happen on your machine. See [Privacy](/privacy/) for the Wireshark proof."
+a1 = "No. Voice recognition, punctuation, and translation all happen on your machine. See [Privacy](/privacy/) for a 30-second way to verify it."
 q2 = "Does OFFTYPE work offline?"
 a2 = "Yes, after the first model download. Subsequent use is fully offline."
 q3 = "Can I use it on macOS or Linux?"
