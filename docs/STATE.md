@@ -12,6 +12,7 @@
   - MAY-BLOCK: Pages workflow written but not enabled; Runbook A step 2 must enable Pages and verify both manifests.
   - `hugo.toml` `params.version` intentionally still `1.0.1`; Runbook A step 4 flips to `1.2.0`.
 - **Round Log**
+  - 2026-12-02 Batch 1A-copy: compare names Typeless, OFFTYPE price → Free, global-neutral copy.
   - 2026-12-02 Batch 1A: local implementation + verification complete; await Owner preview / Batch 1B.
   - 2026-12-02 Step 4 Freeze-to-Disk: this file + `docs/PLAN-v1.2.0.md`.
   - 2026-12-02 Step 3 Convergence: decisions frozen.

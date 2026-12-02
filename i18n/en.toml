@@ -88,12 +88,12 @@ link = "See the proof →"
 
 [home.values.translate]
 title = "Real-Time Translation"
-desc = "Speak Chinese, get English. Or Japanese, Korean, French, German, Spanish, or Chinese. Seven output languages, all processed on-device."
+desc = "Speak naturally and type in another language. On-device translation across seven output languages: English, Japanese, Korean, French, Spanish, German, and Chinese."
 link = "Compare features →"
 
 [home.values.dialects]
-title = "52 Languages & Dialects"
-desc = "Mandarin, English, Cantonese, Sichuanese, Vietnamese, Arabic, Hindi, and many more. 30 languages + 22 Chinese dialects, all recognized on-device."
+title = "30+ Languages & Dialects"
+desc = "English, Japanese, Korean, French, Spanish, German, Arabic, Hindi, Vietnamese, and regional dialects — all recognized on-device."
 link = "See all models →"
 
 [home.steps]
@@ -126,8 +126,8 @@ subtitle = "Three different approaches to voice input. One of them stays on your
 [compare.table]
 [compare.table.header]
 feature = "Feature"
-cloud = "Cloud-based"
-offline = "Offline transcription"
+cloud = "Typeless"
+offline = "Offline-only tools"
 offtype = "OFFTYPE"
 
 [compare.table.row]
@@ -145,7 +145,7 @@ offtype = "Local"
 
 [compare.table.row.platform]
 cloud = "Cross-platform"
-offline = "Apple Silicon only"
+offline = "Mostly macOS"
 offtype = "Windows"
 
 [compare.table.row.internet]
@@ -156,11 +156,11 @@ offtype = "No"
 [compare.table.row.price]
 cloud = "Subscription"
 offline = "One-time"
-offtype = "One-time"
+offtype = "Free"
 
 [compare.summary]
 title = "What this means"
-body = "Among the tools we compared, OFFTYPE keeps both transcription and AI post-processing on-device. Cloud-based tools require an internet connection. Most offline tools skip the post-processing step entirely — OFFTYPE handles correction, translation, and polish locally."
+body = "Typeless processes speech in the cloud and requires an internet connection. Offline-only transcription tools keep audio local but typically omit AI post-processing. OFFTYPE does both on-device: transcription, translation, and polishing all run locally, with no network required."
 
 [compare.cta]
 title = "Ready to try it?"
@@ -236,11 +236,11 @@ body = "OFFTYPE downloads models on demand. The installer includes the model man
 
 [download.models.sense_voice]
 name = "SenseVoice-Small"
-desc = "Default ASR. Supports Mandarin, English, Japanese, Korean, Cantonese. Language auto-detected."
+desc = "Default ASR. Supports English, Japanese, Korean, Chinese, and Cantonese. Language auto-detected."
 
 [download.models.qwen3_asr]
 name = "Qwen3-ASR 0.6B"
-desc = "Wider coverage: 30 languages + 22 Chinese dialects. Adds Sichuanese, Vietnamese, Arabic, Hindi, and many more. Slower than SenseVoice."
+desc = "Wider coverage: 30+ languages and regional dialects (including English, French, Spanish, German, Vietnamese, Arabic, Hindi, and more). Slower than SenseVoice."
 
 [download.models.qwen25]
 name = "Qwen2.5-1.5B (GGUF)"
@@ -374,7 +374,7 @@ body = "OFFTYPE is a fully offline voice input tool. Speak naturally, and your w
 
 [docs.whatis.features]
 input = "**Voice Input**: Speak → text appears where you're typing"
-translate = "**Translate**: Speak Chinese → output in English, Japanese, Korean, French, Spanish, or German"
+translate = "**Translate**: Speak naturally → output in English, Japanese, Korean, French, Spanish, German, or Chinese"
 polish = "**Polish**: Rewrite casual speech into formal, casual, or simplified styles"
 dictionary = "**Custom Dictionary**: Define how names, terms, and abbreviations should be written"
 
@@ -451,7 +451,7 @@ purpose = "Purpose"
 [docs.firstlaunch.optional.row1]
 model = "Qwen3-ASR"
 size = "~838 MB"
-purpose = "Wider coverage: 30 languages + 22 Chinese dialects (Cantonese, Sichuanese, Vietnamese, Arabic, etc.)"
+purpose = "Wider coverage: 30+ languages and regional dialects (including English, French, Spanish, German, Vietnamese, Arabic, Hindi, and more)."
 
 [docs.firstlaunch.optional.row2]
 model = "Local LLM (1.5B)"
@@ -491,7 +491,7 @@ result = "Speak → text (default)"
 
 [docs.usage.modes.row2]
 mode = "Translate"
-result = "Speak Chinese → translated text"
+result = "Speak naturally → translated text"
 
 [docs.usage.modes.row3]
 mode = "Polish"
@@ -511,7 +511,7 @@ body = "Click the gear icon to open."
 
 [docs.preferences.asr]
 title = "ASR Model"
-body = "Speech recognition model. Downloaded models appear in the list; missing ones show \"(download required).\"\n- **SenseVoice**: Default. 5 languages (Chinese, English, Japanese, Korean, Cantonese). Fast.\n- **Qwen3-ASR**: 30 languages + 22 Chinese dialects (Sichuanese, Vietnamese, Arabic, Hindi, etc.). Slower than SenseVoice."
+body = "Speech recognition model. Downloaded models appear in the list; missing ones show \"(download required).\"\n- **SenseVoice**: Default. 5 languages (English, Japanese, Korean, Chinese, Cantonese). Fast.\n- **Qwen3-ASR**: 30+ languages and regional dialects (including English, French, Spanish, German, Vietnamese, Arabic, Hindi, and more). Slower than SenseVoice."
 
 [docs.preferences.ollama]
 title = "Ollama"
@@ -604,18 +604,18 @@ languages = "Languages"
 
 [docs.dialects.table.row1]
 engine = "**SenseVoice-Small** (default)"
-bestfor = "Mandarin, English, Japanese, Korean"
+bestfor = "English, Japanese, Korean, Chinese"
 languages = "5 languages, auto-detected"
 
 [docs.dialects.table.row2]
 engine = "**Qwen3-ASR**"
 bestfor = "Regional dialects"
-languages = "30 languages + 22 Chinese dialects including Cantonese, Sichuanese, Shanghainese"
+languages = "30+ languages and regional dialects, including English, French, Spanish, German, Vietnamese, Arabic, Hindi, and more"
 outro = "Right-click the tray icon → ASR Engine → choose. The model loads instantly if already downloaded; otherwise it downloads automatically."
 
 [docs.translate]
 title = "Real-time translation"
-intro = "OFFTYPE can translate as you speak. Speak Chinese, get English. Speak English, get Japanese. Seven output languages: English, Japanese, Korean, French, German, Spanish, and Chinese."
+intro = "OFFTYPE can translate as you speak. Speak in one language, get another. Seven output languages: English, Japanese, Korean, French, Spanish, German, and Chinese."
 step1 = "Open Settings → Translation."
 step2 = "Enable translation and choose target language."
 step3 = "Speak. The translated text is what appears at your cursor."
