@@ -1,7 +1,7 @@
 # STATE
 
-- **Current Phase / Slice**: Batch 2A — local visual overhaul + real media
-- **Status**: Batch 2A Local Complete — voiced demo + robots.txt (awaiting Owner preview & Batch 2B push approval)
+- **Current Phase / Slice**: Batch 2B — live release complete
+- **Status**: Project Complete — OFFTYPE v1.2.0 & Overhauled Website Live
 - **Frozen Plan**: `docs/PLAN-v1.2.0.md`
 - **Release**: https://github.com/HugoRorschach/speech-website/releases/tag/v1.2.0
 - **Upstream Baseline**: `c:\Code\speech` `main@d962ce8`
@@ -12,13 +12,11 @@
 - **Blocking / Residual**
   - None. Pages enabled (`build_type=workflow`, `cname=null`); both manifests HTTP 200 + matching hash.
 - **Round Log**
+  - 2026-12-02 Batch 2B: pushed overhauled site, voiced demo, robots.txt; live smoke verified.
   - 2026-12-02 Batch 2A-media: voiced 38 s English→JA/FR/ES demo (1280×800, 989 KB, AAC mono, TP -1.3 dBFS), poster at 00:36.5, robots.txt added; build clean; no push.
   - 2026-12-02 Batch 2A: local overhaul — cropped silent demo (1200×750, 26 s, 335 KB), two native screenshots as WebP, `/compare` merged into `#compare`, OG refreshed; build clean; no push.
   - 2026-12-02 Batch 1B: Runbook A executed — Release v1.2.0 live (asset 168,109,015 B / `d3c06825…` verified, digest match); site flipped to v1.2.0; offtype.app + HugoRorschach.github.io `version.json` both 200 / `3b16058f…`.
   - 2026-12-02 Batch 1A-privacy: removed legacy Wireshark image; Airplane Mode verify card.
   - 2026-12-02 Batch 1A-copy: compare names Typeless, OFFTYPE price → Free, global-neutral copy.
   - 2026-12-02 Batch 1A: local implementation + verification complete; await Owner preview / Batch 1B.
-  - 2026-12-02 Step 4 Freeze-to-Disk: this file + `docs/PLAN-v1.2.0.md`.
-  - 2026-12-02 Step 3 Convergence: decisions frozen.
-  - 2026-12-02 Step 2 PLAN: draft + revisions.
-  - 2026-12-02 Step 1 REVIEW: facts captured.
+  - 2026-12-02 Steps 1–4: review, plan, convergence, and freeze-to-disk completed.
