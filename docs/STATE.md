@@ -1,15 +1,16 @@
 # STATE
 
-- **Current Phase / Slice**: SEO v1.2.2 — Batch A 本地实施完成（待 DA 核查 / 推送）
-- **Status**: `IMPLEMENT`（Batch A 已本地提交；Batch B–D 未动）
+- **Current Phase / Slice**: SEO v1.2.2 — Batch B–D 本地实施完成（待 DA 核查 / 推送）
+- **Status**: `IMPLEMENT`（Batch A 已本地提交；Batch B–D 已本地提交，未推送）
 - **Frozen Plan**: `docs/PLAN-seo-v1.2.2.md`（v1.2.0 历史基线：`docs/PLAN-v1.2.0.md`）
 - **Release**: https://github.com/HugoRorschach/speech-website/releases/tag/v1.2.0
 - **Upstream Baseline**: `c:\Code\speech` `main@d962ce8`
   - `version.json` 3,170 B `3b16058f9651f108b5e89cdf7b56566117a9abd751f6f601fb4ad55acfa4c8ac`
   - `OFFTYPE-Setup-1.2.0.exe` 168,109,015 B `d3c06825e235488bb8ec83b9fe7c7e381234bc0be0dc326d63ce9f6e8640fdda`
 - **Blocking / Residual**
-  - Batch A 已本地提交，待 DA 核查 / 推送；Batch B–D 待授权。
+  - Batch B–D 已本地提交，待 DA 核查 / 推送。
 - **Round Log**
+  - 2026-12-02 SEO v1.2.2 Batch B–D (`IMPLEMENT`): 全站 SEO 门面（hugo.toml 默认描述、5 核心页 title/description/lastmod）、head.html（og:type=website、CSS minify+fingerprint、PNG favicon、SoftwareApplication JSON-LD 改用 dict）、Compare 摘要与内链、Contact 退款卡片与措辞清理（DA-1 3 列防折行）、3 个英语着陆页（`landing.html` + `.prose` + 竞品事实留证）+ Footer 第 4 列 Comparisons（DA-2 断点降序）；本地提交，未推送。
   - 2026-12-02 SEO v1.2.2 Batch A (`IMPLEMENT`): 修复 4 个线上 Bug（A1 `footer.copyright` / A4 `privacy_policy.disclaimer` 表作用域归位；A2 License/Notice 页脚 `*.footer.text` 键名；A3 Privacy 架构标题 H4→H3 + CSS 选择器），`hugo --minify --gc` 通过；待 DA 核查后推送。
   - 2026-12-02 SEO v1.2.2 Step 4 (`DA-FROZEN`): 终审 PLAN v1.2.2 (rev 2)，收口 §6 全部待决项并合入 DA-1（Contact 3 卡防邮箱折行）/ DA-2（Footer 断点降序）/ DA-3（核心页 lastmod + H3 校验口径），落盘 `docs/PLAN-seo-v1.2.2.md` 与 `docs/STATE.md`；待 Owner 签署 `IMPLEMENT`。
   - 2026-12-02 SEO v1.2.2 Steps 1–3: GSC 6 个月诊断（2,400 曝光全为 off-type 错词，目标词 0 曝光）→ Claude Code 只读摸底（确诊 4 个 i18n 空键 + Privacy H4 跳级）→ PLAN 初稿 → Claude Web R1–R6 审查收敛为 rev 2。

@@ -13,7 +13,7 @@
 <link rel="canonical" href="{{ .Permalink }}">
 
 {{/* Open Graph */}}
-<meta property="og:type" content="{{ cond $isHome "website" "article" }}">
+<meta property="og:type" content="website">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
@@ -33,32 +33,50 @@
 
 {{/* Favicon, styles */}}
 <link rel="icon" type="image/svg+xml" href="{{ "logo/offtype-icon-teal.svg" | relURL }}">
+<link rel="icon" type="image/png" sizes="48x48" href="{{ "favicon-48x48.png" | relURL }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | relURL }}">
 {{ with resources.Get "css/main.css" }}
-<link rel="stylesheet" href="{{ .RelPermalink }}">
+{{ $css := . | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{ end }}
 
 {{/* JSON-LD: SoftwareApplication (homepage only) */}}
 {{- if $isHome }}
+{{- $version := .Site.Params.version -}}
+{{- $shot := "" -}}
+{{- with resources.Get "media/screenshot-translate.jpg" -}}
+  {{- $shot = (.Process "webp q90").Permalink -}}
+{{- end -}}
+{{- $schema := dict
+  "@context" "https://schema.org"
+  "@type" "SoftwareApplication"
+  "name" "OFFTYPE"
+  "description" $desc
+  "url" (absURL "")
+  "image" (absURL "og-image.png")
+  "applicationCategory" "ProductivityApplication"
+  "operatingSystem" "Windows 10 or later (64-bit)"
+  "softwareVersion" $version
+  "downloadUrl" (printf "https://github.com/HugoRorschach/speech-website/releases/download/v%s/OFFTYPE-Setup-%s.exe" $version $version)
+  "softwareRequirements" "Windows 10 or later (64-bit); 8 GB RAM recommended; 2 GB available disk space; standard Windows-compatible microphone"
+  "featureList" (slice
+    "On-device speech-to-text for Windows"
+    "Push-to-Talk and VAD (continuous listening) modes"
+    "On-device translation between languages"
+    "Local AI polishing and punctuation correction"
+    "Optional Qwen3-ASR: 30+ languages and 22 Chinese dialects"
+  )
+  "license" (absURL "license/")
+  "releaseNotes" (printf "https://github.com/HugoRorschach/speech-website/releases/tag/v%s" $version)
+  "softwareHelp" (absURL "docs/")
+  "isAccessibleForFree" true
+  "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD")
+  "publisher" (dict "@type" "Organization" "name" "OFFTYPE" "url" (absURL ""))
+-}}
+{{- with $shot -}}
+  {{- $schema = merge $schema (dict "screenshot" .) -}}
+{{- end -}}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "OFFTYPE",
-  "operatingSystem": "Windows 10, Windows 11",
-  "applicationCategory": "ProductivityApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "description": "{{ $desc }}",
-  "url": "https://offtype.app/",
-  "image": "{{ $ogImage }}",
-  "publisher": {
-    "@type": "Organization",
-    "name": "OFFTYPE",
-    "url": "https://offtype.app/"
-  }
-}
+{{ $schema | jsonify | safeJS }}
 </script>
 {{- end }}

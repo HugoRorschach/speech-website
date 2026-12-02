@@ -39,6 +39,7 @@ download = "Download"
 copyright = "&copy; 2026 OFFTYPE. All rights reserved."
 [footer.column]
 product = "Product"
+comparisons = "Comparisons"
 resources = "Resources"
 legal = "Legal"
 
@@ -53,6 +54,16 @@ license = "License"
 notice = "Notice"
 contact = "Contact"
 support_kofi = "Support on Ko-fi"
+offline_voice_typing = "Offline voice typing for Windows"
+wispr_flow_alt = "Alternative to Wispr Flow"
+typeless_alt = "Alternative to Typeless"
+
+[crosslink]
+install = "Installation guide"
+privacy = "How privacy works"
+download = "Download OFFTYPE"
+privacy_policy = "Privacy policy"
+faq = "FAQ & troubleshooting"
 
 # 4. Common UI strings
 [button]
@@ -182,7 +193,7 @@ subtitle = "Three different approaches to voice input. One of them stays on your
 [compare.table]
 [compare.table.header]
 feature = "Feature"
-cloud = "Typeless"
+cloud = "Typeless / Wispr Flow"
 offline = "Offline-only tools"
 offtype = "OFFTYPE"
 
@@ -216,7 +227,7 @@ offtype = "Free"
 
 [compare.summary]
 title = "What this means"
-body = "Typeless processes speech in the cloud and requires an internet connection. Offline-only transcription tools keep audio local but typically omit AI post-processing. OFFTYPE does both on-device: transcription, translation, and polishing all run locally, with no network required."
+body = "Cloud dictation tools like Typeless and Wispr Flow process speech on remote servers and require an internet connection. Offline-only transcription tools keep audio local but typically omit AI post-processing. OFFTYPE does both on-device: transcription, translation, and polishing all run locally, with no network required."
 
 [compare.cta]
 title = "Ready to try it?"
@@ -389,7 +400,7 @@ subtitle = "A small team, working out of one timezone. Email is the fastest way 
 
 [contact.summary]
 p1 = "Pick the email that matches what you need. If you're not sure, use [hello@offtype.app](mailto:hello@offtype.app) and we'll route it."
-response = "Response time: typically within 2 business days. Refund requests are processed within 3 business days of receipt."
+response = "Response time: typically within 2 business days."
 
 [contact.card]
 general_label = "General & press"
@@ -403,10 +414,6 @@ support_note = "Bugs, installation issues, troubleshooting, feature requests. Pl
 privacy_label = "Privacy & data"
 privacy_email = "privacy@offtype.app"
 privacy_note = "Questions about our [Privacy Policy](/privacy-policy/), data handling, or compliance."
-
-refund_label = "Refunds & billing"
-refund_email = "refund@offtype.app"
-refund_note = "Billing and refund questions for paid purchases. Email us and we'll help."
 
 [contact.before]
 title = "Before you email"

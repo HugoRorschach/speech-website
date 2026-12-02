@@ -89,7 +89,7 @@
     <div class="showcase-grid">
       <article class="shot-card">
         <div class="shot-frame">
-          <img src="{{ $webpT.RelPermalink }}" width="{{ $webpT.Width }}" height="{{ $webpT.Height }}" alt="OFFTYPE Recent Results panel showing English, German, Spanish, and Japanese translations">
+          <img src="{{ $webpT.RelPermalink }}" width="{{ $webpT.Width }}" height="{{ $webpT.Height }}" loading="lazy" decoding="async" alt="OFFTYPE Recent Results panel showing English, German, Spanish, and Japanese translations">
         </div>
         <div class="shot-copy">
           <p class="eyebrow">{{ i18n "home.showcase.translate.label" }}</p>
@@ -100,7 +100,7 @@
 
       <article class="shot-card">
         <div class="shot-frame">
-          <img src="{{ $webpP.RelPermalink }}" width="{{ $webpP.Width }}" height="{{ $webpP.Height }}" alt="OFFTYPE Preferences panel with model selection, custom dictionary, microphone test, and hotkeys">
+          <img src="{{ $webpP.RelPermalink }}" width="{{ $webpP.Width }}" height="{{ $webpP.Height }}" loading="lazy" decoding="async" alt="OFFTYPE Preferences panel with model selection, custom dictionary, microphone test, and hotkeys">
         </div>
         <div class="shot-copy">
           <p class="eyebrow">{{ i18n "home.showcase.preferences.label" }}</p>
@@ -187,6 +187,16 @@
           </tr>
         </tbody>
       </table>
+    </div>
+
+    <div class="compare-note">
+      <p class="compare-note-title">{{ i18n "compare.summary.title" }}</p>
+      <p class="compare-note-body">{{ i18n "compare.summary.body" }}</p>
+      <p class="caption compare-links">
+        <a href="{{ "/offline-voice-typing-windows/" | relLangURL }}">{{ i18n "footer.link.offline_voice_typing" }}</a>
+        <a href="{{ "/wispr-flow-alternative/" | relLangURL }}">{{ i18n "footer.link.wispr_flow_alt" }}</a>
+        <a href="{{ "/typeless-alternative/" | relLangURL }}">{{ i18n "footer.link.typeless_alt" }}</a>
+      </p>
     </div>
   </div>
 </section>

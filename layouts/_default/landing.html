@@ -1,0 +1,40 @@
+{{ define "main" }}
+
+<section class="page-hero">
+  <div class="container">
+    {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Params.updated }}<p class="page-sub">{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container-narrow">
+    <article class="docs-doc prose">
+      {{ .Content }}
+    </article>
+
+    {{ with .Params.competitor }}
+    <p class="caption" style="margin-top:var(--space-4);color:var(--color-text-tertiary);">
+      {{ . }} is a trademark of its respective owner. OFFTYPE is not affiliated with or endorsed by {{ . }}. This comparison is based on publicly available information at the time of writing and may change.
+    </p>
+    {{ end }}
+
+    {{ if .Params.show_verify }}
+    <div style="margin-top:var(--space-4);">
+      {{ partial "verify-card.html" . }}
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+<section class="section cta-section">
+  <div class="container">
+    <p class="eyebrow eyebrow-accent">{{ i18n "home.cta.eyebrow" }}</p>
+    <h2 class="section-title">{{ i18n "home.cta.title" }}</h2>
+    <p class="cta-body">{{ i18n "home.cta.body" }}</p>
+    <a href="{{ "/download/" | relLangURL }}" class="btn btn-primary btn-large">{{ i18n "button.download_windows" }}</a>
+  </div>
+</section>
+
+{{ end }}
